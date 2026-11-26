@@ -7,36 +7,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Actualizaciones firmadas de Captura para macOS.</description>
     <language>es</language>
     <item>
-      <title>Captura 0.13.8</title>
-      <link>https://github.com/arenter1/captura-updates/releases/tag/v0.13.8</link>
-      <pubDate>Thu, 12 Nov 2026 00:00:04 +0000</pubDate>
-      <sparkle:version>42</sparkle:version>
-      <sparkle:shortVersionString>0.13.8</sparkle:shortVersionString>
+      <title>Captura 0.13.9</title>
+      <link>https://github.com/arenter1/captura-updates/releases/tag/v0.13.9</link>
+      <pubDate>Wed, 25 Nov 2026 22:46:49 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>0.13.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description sparkle:format="plain-text"># Captura 0.13.8
+      <description sparkle:format="plain-text"># Captura 0.13.9
 
-## OCR que se recupera cuando el motor tarda
+## Vista previa de macOS
 
-- Si el reconocimiento de precisión no responde a tiempo, Captura utiliza automáticamente una ruta rápida para devolver el texto.
-- Los reintentos ya no quedan esperando detrás de una solicitud atascada. La cancelación devuelve el control y los resultados tardíos no reemplazan lo que ya estás revisando.
-- Se conserva el reconocimiento de documentos y tablas. Durante la recuperación rápida también se pueden reconstruir tablas simples por su alineación, con celdas editables y copia para Excel, Numbers o Sheets.
-- El editor identifica los resultados recuperados y recuerda revisarlos: la ruta rápida puede omitir caracteres aislados o no interpretar tablas complejas.
+La ventana se ajusta a las proporciones de tu captura y deja un margen pequeño alrededor de la imagen. Desde la barra nativa puedes cambiar el zoom, fijar la ventana, extraer texto, guardar el PNG o copiarlo. Pulsa Marcación para mostrar las herramientas de dibujo y anotación. Enter, ⌘C y Ctrl+C copian la imagen y cierran la vista previa. Esc la cierra.
 
-## Enter y Escape en el selector
+## OCR automático y local
 
-- Enter y el Enter numérico confirman el área aunque un botón de la barra tenga el foco.
-- Escape cancela la selección normal y la selección de OCR. Los atajos de confirmación y cancelación se retiran al cerrar el selector.
-- Se mantienen Ctrl+C/⌘C para copiar directamente y el inicio automático del OCR al soltar el área seleccionada.
+Captura elige entre Apple Vision y Paddle Tiny según la imagen. Usa Paddle Tiny para capturas breves con letra pequeña, algunas tarjetas con texto y la relectura de celdas. Vision reconoce párrafos largos y conserva la estructura de las tablas para revisarlas y pegarlas en una hoja de cálculo. El modelo se carga al usarlo y se libera después de un periodo de inactividad.
 
-Sin nuevas dependencias ni trabajo periódico en reposo. Se conservan las preferencias, los temas, el editor y la grabación.
-
-macOS puede solicitar renovar el permiso de Grabación de pantalla después de actualizar.
+Conviene revisar signos de apertura y caracteres aislados antes de usar el texto. macOS puede solicitar que renueves el permiso de grabación de pantalla tras actualizar.
 </description>
-      <enclosure url="https://github.com/arenter1/captura-updates/releases/download/v0.13.8/Captura-0.13.8.zip" length="3767642" type="application/octet-stream" sparkle:edSignature="l1Fxk6dnHwVwReloLm7OjIfzegqIWkdQHiA46Vtykehr6L9MhScM+DP3Jteq6Nw5QfrazmOileNDING0yCyeDQ=="></enclosure>
+      <enclosure url="https://github.com/arenter1/captura-updates/releases/download/v0.13.9/Captura-0.13.9.zip" length="15404633" type="application/octet-stream" sparkle:edSignature="0b83XZBnlYdI0ELkfZYRAibOcx2DFKA7ZT1KNN4lRxmoD0nEmsUk8UfpWsGYBAddf51nqsTOCXLzCqwvoG6TCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +Jo/ntawhwIUAM8b5Fy1kGXsKQ7++cuDT+JaGyYI6/6exeedBHGBiiykJ6PpdxfC9hLvbAc+QDiHlfdmvfYhDw==
-length: 2762
+edSignature: Znlrw/pUlV+JTukyAlBdw9ZD8YtmfvoITGCNHrv4o9X9EVDqADPwXazgD18p9oM44NrlAuaN5zutHF9Vq/0eDQ==
+length: 2399
 -->
